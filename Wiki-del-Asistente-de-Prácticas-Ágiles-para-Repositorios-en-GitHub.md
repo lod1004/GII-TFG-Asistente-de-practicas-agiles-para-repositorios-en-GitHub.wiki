@@ -3,6 +3,7 @@ Bienvenido a la wiki del proyecto Asistente de Prácticas Ágiles para Repositor
 Autor: Lucas Olmedo Díez
 
 📌 Índice
+
 [¿Qué es esta herramienta?](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#qu%C3%A9-es-esta-herramienta)
 
 [Objetivos del Proyecto](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#objetivos-del-proyecto)
