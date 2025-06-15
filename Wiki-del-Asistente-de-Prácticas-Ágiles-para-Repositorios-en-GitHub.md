@@ -14,7 +14,7 @@ Páginas de la Wiki:
 
 [Instalación local](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/💻-Instalación-Local)
 
-[Tecnologías utilizadas](Uso-de-la-aplicación)
+[Tecnologías utilizadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🛠%EF%B8%8F-Tecnologías-Utilizadas)
 
 🙌 Tutor
 
