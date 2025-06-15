@@ -4,7 +4,7 @@ Autor: Lucas Olmedo Díez
 
 Páginas de la Wiki:
 
-[¿Qué es esta herramienta?](Uso-de-la-aplicación)
+[¿Qué es esta herramienta?](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/❓-¿Qué-es-esta-herramienta%3F)
 
 [Uso de la Aplicación](Uso-de-la-aplicación)
 
