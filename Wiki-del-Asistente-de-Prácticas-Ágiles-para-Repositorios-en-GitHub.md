@@ -10,7 +10,9 @@ Páginas de la Wiki:
 
 [Objetivos del proyecto](Uso-de-la-aplicación)
 
-[Uso de la Aplicación](Uso-de-la-aplicación)
+[Instalación local](Uso-de-la-aplicación)
+
+[Tecnologías utilizadas](Uso-de-la-aplicación)
 
 [Uso de la Aplicación](Uso-de-la-aplicación)
 
