@@ -8,7 +8,7 @@ Páginas de la Wiki:
 
 [Uso de la Aplicación](Uso-de-la-aplicación)
 
-[Objetivos del proyecto](Uso-de-la-aplicación)
+[Objetivos del proyecto](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🎯-Objetivos-del-Proyecto)
 
 [Prácticas ágiles utilizadas](Uso-de-la-aplicación)
 
