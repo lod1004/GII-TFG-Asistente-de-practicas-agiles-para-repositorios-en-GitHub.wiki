@@ -4,17 +4,17 @@ Autor: Lucas Olmedo Díez
 
 Páginas de la Wiki:
 
-[Uso de la Aplicación](Uso-de-la-aplicación)
-
 [¿Qué es esta herramienta?](Uso-de-la-aplicación)
 
+[Uso de la Aplicación](Uso-de-la-aplicación)
+
 [Objetivos del proyecto](Uso-de-la-aplicación)
+
+[Prácticas ágiles utilizadas](Uso-de-la-aplicación)
 
 [Instalación local](Uso-de-la-aplicación)
 
 [Tecnologías utilizadas](Uso-de-la-aplicación)
-
-[Uso de la Aplicación](Uso-de-la-aplicación)
 
 🙌 Tutor
 
