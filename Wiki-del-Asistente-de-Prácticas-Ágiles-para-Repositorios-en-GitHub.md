@@ -10,7 +10,7 @@ Páginas de la Wiki:
 
 [Objetivos del proyecto](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🎯-Objetivos-del-Proyecto)
 
-[Prácticas ágiles utilizadas](Uso-de-la-aplicación)
+[Prácticas ágiles utilizadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🧠-Prácticas-Ágiles-Evaluadas)
 
 [Instalación local](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/💻-Instalación-Local)
 
