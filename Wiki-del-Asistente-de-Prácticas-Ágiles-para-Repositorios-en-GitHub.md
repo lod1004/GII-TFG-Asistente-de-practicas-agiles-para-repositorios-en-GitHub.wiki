@@ -2,22 +2,6 @@ Bienvenido a la wiki del proyecto Asistente de Prácticas Ágiles para Repositor
 
 Autor: Lucas Olmedo Díez
 
-📌 Índice
-
-[¿Qué es esta herramienta?](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#qu%C3%A9-es-esta-herramienta)
-
-[Objetivos del Proyecto](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#objetivos-del-proyecto)
-
-[Tecnologías Utilizadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#tecnolog%C3%ADas-utilizadas)
-
-[Instalación Local](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#instalaci%C3%B3n-local)
-
-[Uso de la Aplicación](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#uso-de-la-aplicaci%C3%B3n)
-
-[Prácticas Ágiles Evaluadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#pr%C3%A1cticas-%C3%A1giles-evaluadas)
-
-[Tutor](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#Tutor)
-
 
 ❓ ¿Qué es esta herramienta?
 
@@ -82,16 +66,6 @@ Asegurarse de utilizar la variable de entorno local en los services de angular (
 
 Será necesario tener una clave de acceso a la API de GitHub para realizar análisis más avanzados. Puedes generar un [token personal aquí](https://github.com/settings/tokens).
 
-
-🚀 Uso de la Aplicación
-
-Iniciar sesión o registrarse
-
-Introduce la URL de un repositorio público de GitHub.
-
-Introduce una o varias URLs de repositorios para usar como fuente de comparación (Puedes seleccionar las ya usadas si has usado la app alguna vez).
-
-La aplicación generará un informe con los resultados de agilidad y una lista con todas las medidas de calidad de proceso.
 
 
 🧠 Prácticas Ágiles Evaluadas
