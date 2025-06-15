@@ -1,5 +1,9 @@
 Bienvenido a la wiki del proyecto Asistente de Prácticas Ágiles para Repositorios, una herramienta web diseñada para ayudar a estudiantes y desarrolladores a evaluar y mejorar la adopción de prácticas ágiles en sus repositorios de GitHub.
 
+Para usar la aplicación acceder al despliegue en el siguiente Link:
+
+https://gii-tfg-asistente-de-practicas-agiles-para-repositor-f3z9mn3lt.vercel.app/
+
 Autor: Lucas Olmedo Díez
 
 Páginas de la Wiki:
