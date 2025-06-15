@@ -1,6 +1,7 @@
 Esta guía ayudará a entender cómo utilizar las distintas funciones de la aplicación Asistente de Prácticas Ágiles para Repositorios en GitHub. Cada sección incluye una breve explicación de su propósito y funcionamiento. 
 
 Para usar la aplicación acceder al despliegue en el siguiente Link:
+
 https://gii-tfg-asistente-de-practicas-agiles-para-repositor-f3z9mn3lt.vercel.app/
 
 1️⃣ Crear una cuenta e iniciar sesión
