@@ -4,17 +4,18 @@ Autor: Lucas Olmedo Díez
 
 Páginas de la Wiki:
 
-[¿Qué es esta herramienta?](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/❓-¿Qué-es-esta-herramienta%3F)
+[❓ ¿Qué es esta herramienta?](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/❓-¿Qué-es-esta-herramienta%3F)
 
-[Uso de la Aplicación](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🚀-Uso-de-la-Aplicación)
+[🚀 Uso de la Aplicación](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🚀-Uso-de-la-Aplicación)
 
-[Objetivos del proyecto](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🎯-Objetivos-del-Proyecto)
+[🎯 Objetivos del proyecto](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🎯-Objetivos-del-Proyecto)
 
-[Prácticas ágiles utilizadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🧠-Prácticas-Ágiles-Evaluadas)
+[🧠 Prácticas ágiles utilizadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🧠-Prácticas-Ágiles-Evaluadas)
 
-[Instalación local](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/💻-Instalación-Local)
+[💻 Instalación local](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/💻-Instalación-Local)
 
-[Tecnologías utilizadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🛠%EF%B8%8F-Tecnologías-Utilizadas)
+[🛠️ Tecnologías utilizadas](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🛠%EF%B8%8F-Tecnologías-Utilizadas)
+
 
 🙌 Tutor
 
