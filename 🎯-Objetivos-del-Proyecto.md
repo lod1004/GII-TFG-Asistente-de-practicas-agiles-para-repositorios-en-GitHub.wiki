@@ -1,4 +1,5 @@
 ✅ Objetivos funcionales
+
 Estos objetivos definen lo que la aplicación debe permitir hacer al usuario:
 
 Análisis de métricas de calidad del proceso:
@@ -17,6 +18,7 @@ Apoyo a estudiantes en trabajos académicos:
 La aplicación puede utilizar otros TFGs públicos como casos de referencia, facilitando a los estudiantes comparar su progreso con ejemplos reales y mejorar sus proyectos.
 
 🧩 Objetivos no funcionales
+
 Estos objetivos se centran en la calidad técnica, mantenibilidad y experiencia de usuario:
 
 Mantenibilidad y modularidad:
