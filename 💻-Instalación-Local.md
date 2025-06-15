@@ -47,10 +47,13 @@ Instala Angular CLI (v19.2.3)
 
 Global:
 
+
 npm install -g @angular/cli@19.2.3
+
 O local (desde el proyecto):
 
 npm install @angular/cli@19.2.3
+
 Instala MongoDB Compass
 https://www.mongodb.com/products/compass
 
@@ -59,9 +62,11 @@ https://www.mongodb.com/products/compass
 Navega a la carpeta del backend:
 
 cd src/backend
+
 Instala dependencias:
 
 npm install
+
 Configura el archivo .env con tu token de acceso personal de GitHub para poder realizar peticiones a la API:
 👉 [Guía oficial para generar tokens](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/managing-your-personal-access-tokens)
 
@@ -77,12 +82,15 @@ node server.js
 Abre una nueva terminal y navega a:
 
 cd src/frontend
+
 Instala dependencias:
 
 npm install
+
 Ejecuta la aplicación:
 
 ng serve -o
+
 Esto abrirá automáticamente tu navegador en http://localhost:4200.
 
 Asegúrate de que los servicios de Angular estén usando el archivo de entorno correcto:
