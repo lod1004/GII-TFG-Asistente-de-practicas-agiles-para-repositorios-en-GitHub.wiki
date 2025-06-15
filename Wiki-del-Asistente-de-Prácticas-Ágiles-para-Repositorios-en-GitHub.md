@@ -6,7 +6,7 @@ Páginas de la Wiki:
 
 [¿Qué es esta herramienta?](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/❓-¿Qué-es-esta-herramienta%3F)
 
-[Uso de la Aplicación](Uso-de-la-aplicación)
+[Uso de la Aplicación](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🚀-Uso-de-la-Aplicación)
 
 [Objetivos del proyecto](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/🎯-Objetivos-del-Proyecto)
 
