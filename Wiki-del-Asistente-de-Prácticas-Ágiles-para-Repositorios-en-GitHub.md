@@ -12,7 +12,7 @@ Páginas de la Wiki:
 
 [Prácticas ágiles utilizadas](Uso-de-la-aplicación)
 
-[Instalación local](Uso-de-la-aplicación)
+[Instalación local](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/💻-Instalación-Local)
 
 [Tecnologías utilizadas](Uso-de-la-aplicación)
 
