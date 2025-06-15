@@ -32,6 +32,7 @@ Opción 2 - Terminal:
 Abre una terminal y ejecuta:
 
 git clone https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub.git
+
 🧪 Preparar el Entorno
 
 Sigue estos pasos para configurar todo correctamente:
