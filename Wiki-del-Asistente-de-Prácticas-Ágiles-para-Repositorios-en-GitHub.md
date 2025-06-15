@@ -18,11 +18,13 @@ Autor: Lucas Olmedo Díez
 
 [Tutor](https://github.com/lod1004/GII-TFG-Asistente-de-practicas-agiles-para-repositorios-en-GitHub/wiki/_new#Tutor)
 
+
 ❓ ¿Qué es esta herramienta?
 
 Esta aplicación web permite analizar repositorios de GitHub desde la perspectiva de las prácticas ágiles, evaluando distintas medidas de calidad del proceso de desarrollo como frecuencia de commits, y releases uso de issues, documentación de issues y pull requests, entre otras.
 
 Está especialmente pensada para estudiantes que desarrollan sus Trabajos de Fin de Grado (TFG) en entornos colaborativos y desean mejorar su eficiencia y organización siguiendo metodologías ágiles.
+
 
 🎯 Objetivos del Proyecto
 
@@ -33,6 +35,7 @@ Detectar puntos de mejora en el desarrollo del proyecto.
 Generar recomendaciones basadas en métricas de calidad y prácticas ágiles.
 
 Facilitar la incorporación de metodologías ágiles en entornos académicos.
+
 
 🛠️ Tecnologías Utilizadas
 
@@ -45,6 +48,7 @@ APIs utilizadas: GitHub REST API
 Despliegue: [Vercel](Accesible desde el apartado de "Deployments")
 
 Gestión del proyecto: Zube e Issues de GitHub
+
 
 💻 Instalación Local
 
@@ -78,6 +82,7 @@ Asegurarse de utilizar la variable de entorno local en los services de angular (
 
 Será necesario tener una clave de acceso a la API de GitHub para realizar análisis más avanzados. Puedes generar un [token personal aquí](https://github.com/settings/tokens).
 
+
 🚀 Uso de la Aplicación
 
 Iniciar sesión o registrarse
@@ -87,6 +92,7 @@ Introduce la URL de un repositorio público de GitHub.
 Introduce una o varias URLs de repositorios para usar como fuente de comparación (Puedes seleccionar las ya usadas si has usado la app alguna vez).
 
 La aplicación generará un informe con los resultados de agilidad y una lista con todas las medidas de calidad de proceso.
+
 
 🧠 Prácticas Ágiles Evaluadas
 
