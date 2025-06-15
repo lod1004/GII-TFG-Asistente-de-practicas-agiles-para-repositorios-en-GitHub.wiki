@@ -70,6 +70,7 @@ También debes tener configurada una cadena de conexión válida a MongoDB Atlas
 Inicia el servidor:
 
 node server.js
+
 💻 Ejecutar el Frontend
 
 Abre una nueva terminal y navega a:
