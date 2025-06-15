@@ -8,7 +8,7 @@ Páginas de la Wiki:
 
 [¿Qué es esta herramienta?](Uso-de-la-aplicación)
 
-[Uso de la Aplicación](Uso-de-la-aplicación)
+[Objetivos del proyecto](Uso-de-la-aplicación)
 
 [Uso de la Aplicación](Uso-de-la-aplicación)
 
