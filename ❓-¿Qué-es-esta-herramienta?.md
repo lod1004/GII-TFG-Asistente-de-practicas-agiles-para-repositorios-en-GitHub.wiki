@@ -1,0 +1,3 @@
+Esta aplicación web permite analizar repositorios de GitHub desde la perspectiva de las prácticas ágiles, evaluando distintas medidas de calidad del proceso de desarrollo como frecuencia de commits, y releases uso de issues, documentación de issues y pull requests, entre otras.
+
+Está especialmente pensada para estudiantes que desarrollan sus Trabajos de Fin de Grado (TFG) en entornos colaborativos y desean mejorar su eficiencia y organización siguiendo metodologías ágiles.
