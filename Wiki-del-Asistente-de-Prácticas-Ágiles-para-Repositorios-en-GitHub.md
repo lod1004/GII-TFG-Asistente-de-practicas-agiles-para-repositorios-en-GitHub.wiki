@@ -3,10 +3,15 @@ Bienvenido a la wiki del proyecto Asistente de Prácticas Ágiles para Repositor
 Autor: Lucas Olmedo Díez
 
 Páginas de la Wiki:
+
 [Uso de la Aplicación](Uso-de-la-aplicación)
+
+[¿Qué es esta herramienta?](Uso-de-la-aplicación)
+
 [Uso de la Aplicación](Uso-de-la-aplicación)
+
 [Uso de la Aplicación](Uso-de-la-aplicación)
-[Uso de la Aplicación](Uso-de-la-aplicación)
+
 [Uso de la Aplicación](Uso-de-la-aplicación)
 
 🙌 Tutor
