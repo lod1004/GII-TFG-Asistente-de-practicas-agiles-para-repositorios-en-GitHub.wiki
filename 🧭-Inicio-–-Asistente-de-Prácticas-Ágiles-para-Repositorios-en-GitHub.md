@@ -1,5 +1,5 @@
 ¡Bienvenido/a a la wiki del proyecto Asistente de Prácticas Ágiles para Repositorios en GitHub!
-Aquí encontrarás toda la documentación necesaria para comprender, instalar y utilizar esta herramienta web pensada para mejorar la adopción de prácticas ágiles en proyectos colaborativos.
+Aquí encontrarás toda la documentación necesaria para comprender, instalar y utilizar esta herramienta web.
 
 📄 Páginas principales
 🔹 Información general del proyecto
